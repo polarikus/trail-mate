@@ -1,0 +1,5 @@
+Russian installs the ja locale together with the cyrillic external font pack so menu text,
+labels, and received Russian content can render without inflating the firmware image.
+
+This bundle is currently display-only. It does not add a Russian IME yet, but it keeps
+Russian coverage available as an installable package on SD storage.
